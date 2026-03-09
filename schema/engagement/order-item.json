@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "developerName": "orderItem",
+      "masterLabel": "Order Item",
+      "category": "Engagement",
+      "externalDataTranFields": [
+        { "masterLabel": "catalogObjectId",  "developerName": "catalogObjectId",  "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "catalogObjectType","developerName": "catalogObjectType","dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "category",         "developerName": "category",         "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "currency",         "developerName": "currency",         "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "dateTime",         "developerName": "dateTime",         "dataType": "DateTime", "isDataRequired": true  },
+        { "masterLabel": "deviceId",         "developerName": "deviceId",         "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventId",          "developerName": "eventId",          "dataType": "Text",     "isDataRequired": true, "primaryIndexOrder": 1 },
+        { "masterLabel": "eventType",        "developerName": "eventType",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "orderEventId",     "developerName": "orderEventId",     "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "price",            "developerName": "price",            "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "quantity",         "developerName": "quantity",         "dataType": "Number",   "isDataRequired": true  },
+        { "masterLabel": "sessionId",        "developerName": "sessionId",        "dataType": "Text",     "isDataRequired": true  }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "developerName": "identity",
+      "masterLabel": "Identity",
+      "category": "Profile",
+      "externalDataTranFields": [
+        { "masterLabel": "addressLine1",    "developerName": "addressLine1",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "addressLine2",    "developerName": "addressLine2",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "addressLine3",    "developerName": "addressLine3",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "addressLine4",    "developerName": "addressLine4",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "category",        "developerName": "category",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "city",            "developerName": "city",            "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "country",         "developerName": "country",         "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "dateTime",        "developerName": "dateTime",        "dataType": "DateTime", "isDataRequired": true  },
+        { "masterLabel": "deviceId",        "developerName": "deviceId",        "dataType": "Text",     "isDataRequired": true, "primaryIndexOrder": 1 },
+        { "masterLabel": "email",           "developerName": "email",           "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "eventId",         "developerName": "eventId",         "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventType",       "developerName": "eventType",       "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "firstName",       "developerName": "firstName",       "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "isAnonymous",     "developerName": "isAnonymous",     "dataType": "Number",   "isDataRequired": true  },
+        { "masterLabel": "lastName",        "developerName": "lastName",        "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "pageView",        "developerName": "pageView",        "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "phoneNumber",     "developerName": "phoneNumber",     "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "postalCode",      "developerName": "postalCode",      "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sessionId",       "developerName": "sessionId",       "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "sourceChannel",   "developerName": "sourceChannel",   "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceLocale",    "developerName": "sourceLocale",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourcePageType",  "developerName": "sourcePageType",  "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrl",       "developerName": "sourceUrl",       "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrlReferrer","developerName": "sourceUrlReferrer","dataType": "Text",   "isDataRequired": false },
+        { "masterLabel": "stateProvince",   "developerName": "stateProvince",   "dataType": "Text",     "isDataRequired": false }
+      ]
+    }
+  ]
+}

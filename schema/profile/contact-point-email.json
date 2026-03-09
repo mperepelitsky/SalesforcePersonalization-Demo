@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "developerName": "contactPointEmail",
+      "masterLabel": "Contact Point Email",
+      "category": "Profile",
+      "externalDataTranFields": [
+        { "masterLabel": "category",         "developerName": "category",         "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "dateTime",         "developerName": "dateTime",         "dataType": "DateTime", "isDataRequired": true  },
+        { "masterLabel": "deviceId",         "developerName": "deviceId",         "dataType": "Text",     "isDataRequired": true, "primaryIndexOrder": 1 },
+        { "masterLabel": "email",            "developerName": "email",            "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventId",          "developerName": "eventId",          "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventType",        "developerName": "eventType",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "pageView",         "developerName": "pageView",         "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "sessionId",        "developerName": "sessionId",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "sourceChannel",    "developerName": "sourceChannel",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceLocale",     "developerName": "sourceLocale",     "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourcePageType",   "developerName": "sourcePageType",   "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrl",        "developerName": "sourceUrl",        "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrlReferrer","developerName": "sourceUrlReferrer","dataType": "Text",     "isDataRequired": false }
+      ]
+    }
+  ]
+}

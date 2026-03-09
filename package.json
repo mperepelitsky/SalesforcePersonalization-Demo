@@ -1,0 +1,12 @@
+{
+  "name": "salesforce-personalization-demo",
+  "version": "1.0.0",
+  "description": "Einstein Personalization / Marketing Cloud Personalization demo — sitemap, schemas, and org config for a full e-com implementation.",
+  "private": true,
+  "scripts": {
+    "build:schema": "node scripts/build-schema.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

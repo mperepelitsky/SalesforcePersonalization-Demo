@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "developerName": "browse",
+      "masterLabel": "Browse",
+      "category": "Engagement",
+      "externalDataTranFields": [
+        { "masterLabel": "category",        "developerName": "category",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "dateTime",        "developerName": "dateTime",        "dataType": "DateTime", "isDataRequired": true  },
+        { "masterLabel": "deviceId",        "developerName": "deviceId",        "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventId",         "developerName": "eventId",         "dataType": "Text",     "isDataRequired": true, "primaryIndexOrder": 1 },
+        { "masterLabel": "eventType",       "developerName": "eventType",       "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "interactionName", "developerName": "interactionName", "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "pageName",        "developerName": "pageName",        "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "pageType",        "developerName": "pageType",        "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "pageUrl",         "developerName": "pageUrl",         "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "pageView",        "developerName": "pageView",        "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "sessionId",       "developerName": "sessionId",       "dataType": "Text",     "isDataRequired": true  }
+      ]
+    }
+  ]
+}

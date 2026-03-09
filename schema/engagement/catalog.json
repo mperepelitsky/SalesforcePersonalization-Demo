@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "developerName": "catalog",
+      "masterLabel": "Catalog",
+      "category": "Engagement",
+      "externalDataTranFields": [
+        { "masterLabel": "category",                "developerName": "category",                "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "dateTime",                "developerName": "dateTime",                "dataType": "DateTime", "isDataRequired": true  },
+        { "masterLabel": "deviceId",                "developerName": "deviceId",                "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "eventId",                 "developerName": "eventId",                 "dataType": "Text",     "isDataRequired": true, "primaryIndexOrder": 1 },
+        { "masterLabel": "eventType",               "developerName": "eventType",               "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "id",                      "developerName": "id",                      "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "interactionName",         "developerName": "interactionName",         "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "pageView",                "developerName": "pageView",                "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "personalizationContentId","developerName": "personalizationContentId","dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "personalizationId",       "developerName": "personalizationId",       "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sessionId",               "developerName": "sessionId",               "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "sourceChannel",           "developerName": "sourceChannel",           "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceLocale",            "developerName": "sourceLocale",            "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourcePageType",          "developerName": "sourcePageType",          "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrl",               "developerName": "sourceUrl",               "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "sourceUrlReferrer",       "developerName": "sourceUrlReferrer",       "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "type",                    "developerName": "type",                    "dataType": "Text",     "isDataRequired": true  },
+        { "masterLabel": "productName",             "developerName": "attributeProductName",    "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "productSku",              "developerName": "attributeProductSku",     "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "productUrl",              "developerName": "attributeProductUrl",     "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "productImageUrl",         "developerName": "attributeProductImageUrl","dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "unitPrice",               "developerName": "attributeUnitPrice",      "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "inventory",               "developerName": "attributeInventory",      "dataType": "Number",   "isDataRequired": false },
+        { "masterLabel": "color",                   "developerName": "attributeColor",          "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "size",                    "developerName": "attributeSize",           "dataType": "Text",     "isDataRequired": false },
+        { "masterLabel": "itemType",                "developerName": "attributeItemType",       "dataType": "Text",     "isDataRequired": false }
+      ]
+    }
+  ]
+}
